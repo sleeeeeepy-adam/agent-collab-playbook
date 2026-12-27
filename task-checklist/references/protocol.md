@@ -2,6 +2,8 @@
 
 从仓库根目录运行 `python -B task-checklist/scripts/check.py examples/ledger.json`。示例是合成的单项验收，未要求独立复核。复制 examples 到临时目录，改动 result.txt 的一个字符，重跑应报 changed。先检查修改是否符合要求，再更新观察、重新计算文件指纹并复核。
 
+单独安装技能时，以这份技能的 `SKILL.md` 所在目录定位 `scripts/check.py`，把清单参数换为实际文件路径。示例来自完整仓库顶层的 `examples/`，单独安装不包含它。找不到清单或无法执行时，说明缺少的条件，保留未验证状态。
+
 ## 文件协议
 
 UTF-8 JSON。所有证据路径相对于清单所在目录，使用 /，禁止向上跳转和链接。每项含 id、criterion、status 和 evidence 数组。纯文件证据的 command 与 exit 同为 null。命令证据的 file 指向日志，exit 记录整数退出码，另附交付物指纹。哈希按原始字节计算，换行变化也会使其失效。

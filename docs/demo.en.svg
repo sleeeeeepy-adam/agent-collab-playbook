@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 386" width="900" height="386" role="img" aria-labelledby="heading detail" xml:lang="en">
+  <title id="heading">Check a file after handoff</title>
+  <desc id="detail">Changing 42 to 41 invalidates the file digest for task T1. Restoring the original bytes makes the check pass again.</desc>
+  <style>
+    text { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: no-preference) {
+      .step1 { animation: initial-sample 30s linear infinite; }
+      .step2 { animation: edit-copy 30s linear infinite; }
+      .step3 { animation: flag-error 30s linear infinite; }
+      .step4 { animation: restored 30s linear infinite; }
+      .timer { animation: progress 30s linear infinite; }
+    }
+    @keyframes initial-sample { 0%,23% { opacity:1 } 24%,99% { opacity:0 } 100% { opacity:1 } }
+    @keyframes edit-copy { 0%,23% { opacity:0 } 24%,43% { opacity:1 } 44%,100% { opacity:0 } }
+    @keyframes flag-error { 0%,43% { opacity:0 } 44%,75% { opacity:1 } 76%,100% { opacity:0 } }
+    @keyframes restored { 0%,75% { opacity:0 } 76%,99% { opacity:1 } 100% { opacity:0 } }
+    @keyframes progress { 0% { transform:scaleX(0) } 100% { transform:scaleX(1) } }
+  </style>
+  <rect width="900" height="386" rx="20" fill="#101923"/>
+  <g transform="translate(30 19)" fill="none" stroke="#65D8D1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h19v24H4z M9 10h8 M9 16h5 M15 22l4 4 10-12"/></g>
+  <text x="76" y="42" font-size="18" fill="#65D8D1" font-weight="700" letter-spacing="1.8">TASK CHECKLIST</text>
+  <text x="870" y="42" font-size="17" fill="#C2CFDC" text-anchor="end">SAMPLE  /  30 s</text>
+  <rect x="32" y="124" width="386" height="116" rx="13" fill="#1D2A37"/>
+  <rect x="482" y="124" width="386" height="116" rx="13" fill="#1D2A37"/>
+  <text x="55" y="159" font-size="20" fill="#C2CFDC" font-weight="500">Reviewed result.txt</text>
+  <text x="505" y="159" font-size="20" fill="#C2CFDC" font-weight="500">Current result.txt</text>
+  <text x="54" y="215" font-size="44" fill="#F6F8FA" class="code" font-weight="700">Total: 42</text>
+  <rect x="32" y="359" width="836" height="4" rx="2" fill="#3D4C5D"/>
+  <g transform="translate(32 359)"><rect width="836" height="4" rx="2" fill="#65D8D1" class="timer"/></g>
+  <g class="step1" opacity="0">
+  <text x="32" y="97" font-size="30" fill="#F6F8FA" font-weight="650">Recheck a file before handoff</text>
+  <text x="867" y="94" font-size="18" fill="#C2CFDC" text-anchor="end" class="code">01 / 04</text>
+  <text x="450" y="193" font-size="33" fill="#72E3B0" font-weight="700" text-anchor="middle">=</text>
+  <text x="504" y="215" font-size="44" fill="#72E3B0" class="code" font-weight="700">Total: 42</text>
+  <rect x="32" y="261" width="115" height="39" rx="9" fill="#72E3B0"/>
+  <path d="M48 280l5 5 10-11" fill="none" stroke="#101923" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="288" font-size="22" fill="#101923" class="code" font-weight="700">PASS</text>
+  <text x="168" y="288" font-size="23" fill="#F6F8FA" class="code">ledger.json  /  T1</text>
+  <text x="32" y="334" font-size="22" fill="#C2CFDC" >The current file matches the digest in the ledger.</text>
+  </g>
+  <g class="step2" opacity="0">
+  <text x="32" y="97" font-size="30" fill="#F6F8FA" font-weight="650">Change one digit in a copy</text>
+  <text x="867" y="94" font-size="18" fill="#C2CFDC" text-anchor="end" class="code">02 / 04</text>
+  <text x="450" y="193" font-size="33" fill="#F7D176" font-weight="700" text-anchor="middle">≠</text>
+  <text x="504" y="215" font-size="44" fill="#F7D176" class="code" font-weight="700">Total: 41</text>
+  <rect x="32" y="261" width="115" height="39" rx="9" fill="#F7D176"/>
+  <path d="M48 286l4-1 11-11-3-3-11 11z" fill="none" stroke="#101923" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="288" font-size="22" fill="#101923" class="code" font-weight="700">EDIT</text>
+  <text x="168" y="288" font-size="23" fill="#F6F8FA" class="code">result.txt     42 → 41</text>
+  <text x="32" y="334" font-size="22" fill="#C2CFDC" >Keep the ledger unchanged and run the same check.</text>
+  </g>
+  <g class="step3" opacity="1">
+  <text x="32" y="97" font-size="30" fill="#F6F8FA" font-weight="650">The file for task T1 has changed</text>
+  <text x="867" y="94" font-size="18" fill="#C2CFDC" text-anchor="end" class="code">03 / 04</text>
+  <text x="450" y="193" font-size="33" fill="#FFAA94" font-weight="700" text-anchor="middle">≠</text>
+  <text x="504" y="215" font-size="44" fill="#FFAA94" class="code" font-weight="700">Total: 41</text>
+  <rect x="32" y="261" width="115" height="39" rx="9" fill="#FFAA94"/>
+  <path d="M49 274l12 12 M49 286l12-12" fill="none" stroke="#101923" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="288" font-size="22" fill="#101923" class="code" font-weight="700">FAIL</text>
+  <text x="168" y="288" font-size="23" fill="#F6F8FA" class="code">T1 evidence 1: empty or changed</text>
+  <text x="32" y="334" font-size="22" fill="#C2CFDC" >Inspect the change before recording a new digest.</text>
+  </g>
+  <g class="step4" opacity="0">
+  <text x="32" y="97" font-size="30" fill="#F6F8FA" font-weight="650">Restore the original sample and rerun</text>
+  <text x="867" y="94" font-size="18" fill="#C2CFDC" text-anchor="end" class="code">04 / 04</text>
+  <text x="450" y="193" font-size="33" fill="#72E3B0" font-weight="700" text-anchor="middle">=</text>
+  <text x="504" y="215" font-size="44" fill="#72E3B0" class="code" font-weight="700">Total: 42</text>
+  <rect x="32" y="261" width="115" height="39" rx="9" fill="#72E3B0"/>
+  <path d="M48 280l5 5 10-11" fill="none" stroke="#101923" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="288" font-size="22" fill="#101923" class="code" font-weight="700">PASS</text>
+  <text x="168" y="288" font-size="23" fill="#F6F8FA" class="code">ledger.json  /  T1</text>
+  <text x="32" y="334" font-size="22" fill="#C2CFDC" >A matching digest cannot reveal missing requirements.</text>
+  </g>
+</svg>
