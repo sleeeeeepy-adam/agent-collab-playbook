@@ -1,0 +1,21 @@
+{
+  "author": "writer",
+  "require_independent": false,
+  "tasks": [
+    {
+      "id": "T1",
+      "criterion": "Record 19 + 23 in result.txt",
+      "status": "done",
+      "evidence": [
+        {
+          "file": "result.txt",
+          "sha256": "57e4fae50bde47f98be5103cbcc2a42438209130358f1f224592dde8cdaf71b5",
+          "observation": "Line 1 gives 42, equal to 19 + 23.",
+          "command": null,
+          "exit": null
+        }
+      ]
+    }
+  ],
+  "review": null
+}

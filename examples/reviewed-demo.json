@@ -1,0 +1,28 @@
+{
+  "author": "writer",
+  "require_independent": true,
+  "tasks": [
+    {
+      "id": "T1",
+      "criterion": "Record 19 + 23 in result.txt",
+      "status": "done",
+      "evidence": [
+        {
+          "file": "result.txt",
+          "sha256": "57e4fae50bde47f98be5103cbcc2a42438209130358f1f224592dde8cdaf71b5",
+          "observation": "Line 1 gives 42, equal to 19 + 23.",
+          "command": null,
+          "exit": null
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "independent",
+    "reviewer": "fictional-reviewer",
+    "revision": "ef0a61c0e23b5c7c18fc6b404677ffafdde14b78703059c38be12386be6ee5b8",
+    "verdict": "pass",
+    "file": "review-demo.md",
+    "sha256": "ee04842e168885ea3ae63ac6e0ef66408d94dd36af87e19d006a08245462a8fc"
+  }
+}
